@@ -12,7 +12,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata= {
-  metadataBase: new URL("https://shivji.vercel.app/"),
+  metadataBase: new URL("https://shivji-demo.vercel.app/"),
 
   openGraph: {
     title: "shivji",
@@ -39,7 +39,7 @@ export const metadata= {
   },
 
  other: {
-    "og:image:secure_url": "https://shivji.vercel.app/og.jpg",
+    "og:image:secure_url": "https://shivji-demo.vercel.app/og.jpg",
     "og:image:type": "image/jpg",
   },
 };

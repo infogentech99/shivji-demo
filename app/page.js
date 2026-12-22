@@ -162,7 +162,7 @@ const audioRef = useRef(null);
 
       <audio
         ref={audioRef}
-        src="/assets/song.mp3"
+        src="/song.mp3"
         loop
         preload="auto"
         playsInline
