@@ -1,0 +1,339 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-cormorant: "Cormorant Garamond", serif;
+  --font-playfair: "Playfair Display", serif;
+  --font-montserrat: "Montserrat", sans-serif;
+}
+
+.font-cormorant,
+.font-playfair,
+.font-montserrat {
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+/*This is a Tailwind CSS v4 feature.
+
+It allows you to define custom theme variables that Tailwind can use.*/
+
+@layer base {
+
+  /*Base styles for the application*/
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    background-color: #ffffff;
+    overflow-x: hidden;
+    overflow-y: auto;
+    scroll-behavior: smooth;
+  }
+}
+
+@keyframes cloudFloatRtl {
+
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+
+  50% {
+    transform: translate3d(-20px, -4px, 0);
+  }
+}
+
+@keyframes cloudFloatLtr {
+
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+
+  50% {
+    transform: translate3d(20px, -4px, 0);
+  }
+}
+
+@keyframes streamFlow {
+
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1) rotate(0deg);
+  }
+
+  50% {
+    transform: translate3d(12px, 8px, 0) scale(1.02) rotate(0.8deg);
+  }
+}
+
+@keyframes waveUndulate {
+
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scaleY(1);
+  }
+
+  50% {
+    transform: translate3d(-10px, -6px, 0) scaleY(1.045);
+  }
+}
+
+@keyframes silkFlutter {
+
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotate(0deg) scale(1);
+  }
+
+  50% {
+    transform: translate3d(6px, -6px, 0) rotate(-1.1deg) scale(1.015);
+  }
+}
+
+@keyframes sparkleTwinkle {
+
+  0%,
+  100% {
+    opacity: 0.45;
+    transform: scale(0.98);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.04);
+  }
+}
+
+@keyframes divineFloat {
+
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+
+  50% {
+    transform: translate3d(0, -7px, 0);
+  }
+}
+
+@keyframes handHoldBreath {
+
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+
+  50% {
+    transform: translate3d(0, -4px, 0);
+  }
+}
+
+@keyframes moonGlow {
+
+  0%,
+  100% {
+    filter: drop-shadow(0 0 6px rgba(235, 191, 82, 0.55));
+    transform: translateX(-50%) scale(1);
+  }
+
+  50% {
+    filter: drop-shadow(0 0 14px rgba(242, 203, 98, 0.9));
+    transform: translateX(-50%) scale(1.06);
+  }
+}
+
+@keyframes scrollHover {
+
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+    filter: drop-shadow(0 18px 34px rgba(107, 74, 24, 0.22));
+  }
+
+  50% {
+    transform: translate3d(0, -8px, 0);
+    filter: drop-shadow(0 26px 44px rgba(107, 74, 24, 0.28));
+  }
+}
+
+@keyframes pondShimmer {
+
+  0%,
+  100% {
+    opacity: 0.22;
+    transform: scaleX(0.96);
+  }
+
+  50% {
+    opacity: 0.5;
+    transform: scaleX(1.04);
+  }
+}
+
+@keyframes moteDrift {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 14px, 0) scale(0.7);
+  }
+
+  35% {
+    opacity: 0.85;
+  }
+
+  100% {
+    opacity: 0;
+    transform: translate3d(14px, -34px, 0) scale(1.15);
+  }
+}
+
+@keyframes boatBob {
+
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotate(-0.6deg);
+  }
+
+  50% {
+    transform: translate3d(0, -4px, 0) rotate(0.6deg);
+  }
+}
+
+@keyframes wakeRipple {
+
+  0%,
+  100% {
+    opacity: 0.35;
+    transform: translateX(-50%) scale(0.94);
+  }
+
+  50% {
+    opacity: 0.68;
+    transform: translateX(-50%) scale(1.06);
+  }
+}
+
+.cloud-float-rtl {
+  will-change: transform;
+  animation: cloudFloatRtl 11s ease-in-out infinite;
+}
+
+.cloud-float-ltr {
+  will-change: transform;
+  animation: cloudFloatLtr 11s ease-in-out infinite;
+}
+
+.anim-stream-flow {
+  will-change: transform;
+  animation: streamFlow 7.5s ease-in-out infinite;
+}
+
+.anim-wave-undulate {
+  will-change: transform;
+  transform-origin: left center;
+  animation: waveUndulate 6s ease-in-out infinite;
+}
+
+.anim-silk-flutter {
+  will-change: transform;
+  transform-origin: right center;
+  animation: silkFlutter 6.5s ease-in-out infinite;
+}
+
+
+.anim-sparkle-twinkle {
+  will-change: transform, opacity;
+  animation: sparkleTwinkle 4.2s ease-in-out infinite;
+}
+
+.anim-divine-float {
+  will-change: transform;
+  animation: divineFloat 7s ease-in-out infinite;
+}
+
+.anim-hand-breath {
+  will-change: transform;
+  animation: handHoldBreath 5.5s ease-in-out infinite;
+}
+
+.anim-moon-glow {
+  will-change: transform, filter;
+  animation: moonGlow 4.5s ease-in-out infinite;
+}
+
+.anim-scroll-hover {
+  will-change: transform, filter;
+  animation: scrollHover 6.5s ease-in-out infinite;
+}
+
+.anim-pond-shimmer {
+  will-change: transform, opacity;
+  animation: pondShimmer 5s ease-in-out infinite;
+}
+
+.anim-mote-drift {
+  will-change: transform, opacity;
+  animation: moteDrift 6s ease-in-out infinite;
+}
+
+.anim-boat-bob {
+  will-change: transform;
+  animation: boatBob 4.5s ease-in-out infinite;
+}
+
+.anim-wake-ripple {
+  will-change: transform, opacity;
+  animation: wakeRipple 4.5s ease-in-out infinite;
+}
+
+
+/* It :
+1.controls Loading google fonts
+2. Defining custom Tailwind CSS font utilities.
+3. Setting default styles for the entire application.
+4. Creatung custom animations using @keyframes
+5. Applying those animations through reusable CSS classes.
+But,
+Here focused on:
+creating a smooth, animated wedding website. For example, clouds move, water flows, a boat gently bobs, the moon glows, and decorative elements float.
+~Url : 
+family=Cormorant+Garamond: font Family name.
+ital: Requests italic fonts styles.
+wght@0,300..700: Requests normal font weights from 300 to 700.
+1,300..700: Requests italic font weights from 300 to 700.
+display=swap: Displays a fallback font first, then swaps to the downloaded font when available.
+
+Weight	Meaning
+300	Light
+400	Regular
+500	Medium
+600	Semi-bold
+700	Bold
+
+~Tailwind css font utilities
+- --font-cormorant is a custom CSS variable.
+- "Cormorant Garamond" is the font you want.
+- serif is the fallback font.
+
+~@keyframes: defines how an element should change over time.
+How keyframes work
+0%
+Starting position
+
+50%
+Moves upward
+
+100%
+Returns to start
+
+~ Points:
+- @keyframes = Defines the animation.
+- .anim-boat-bob = Applies the animation.
+- className="anim-boat-bob" = Uses the animation in React.
+
+
+*/
