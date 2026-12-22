@@ -317,7 +317,7 @@ export default function MarriageCountdown({
 
         <div className="font-montserrat mt-[clamp(16px,2.2vw,26px)] inline-block rounded-full border border-[rgba(206,174,102,0.45)] bg-white/90 px-[clamp(14px,2vw,22px)] py-[clamp(6px,0.7vw,8px)] text-[clamp(9.5px,0.88vw,11.5px)] font-medium uppercase tracking-[0.15em] text-[#7c623d] shadow-[0_4px_14px_rgba(176,138,58,0.12)] sm:tracking-[0.18em]">
           {allRevealed
-            ? "✦ DECEMBER 15 • 12:00 PM ✦"
+            ? "✦ JANUARY 15 • 12:00 PM ✦"
             : "+ SCRATCH TO REVEAL +"}
         </div>
       </div>
